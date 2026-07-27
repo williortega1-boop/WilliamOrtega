@@ -1,0 +1,53 @@
+# Hola, soy William Ortega 👋
+
+**Docente | Especialista en E-commerce | Aprendiz de Inteligencia Artificial**
+
+Tengo 52 años y una trayectoria construida en el mundo real. Durante décadas me dediqué a la docencia y al comercio electrónico, descubriendo que la tecnología, en el fondo, siempre se trata de resolver problemas de personas. 
+
+Hoy, he decidido reinventarme. Estoy cursando un Taller de Especialización en IA, arrancando desde cero en programación, pero **no desde cero en la vida**. Mi objetivo es claro: integrar la Inteligencia Artificial con mi experiencia previa para crear soluciones útiles, humanas y aplicables al mundo real.
+
+---
+
+### 🌉 El puente entre mi pasado y mi futuro
+
+No oculto que soy un principiante en el código, pero pongo sobre la mesa décadas de habilidades transferibles que hoy son cruciales en la era de la IA:
+
+*   🎓 **Pedagogía y Didáctica:** Sé cómo desglosar conceptos complejos en pasos sencillos. *Hoy aplico esta misma paciencia para entender la lógica de la IA y para diseñar mejores prompts.*
+*   📈 **Visión de Negocio y E-commerce:** Entiendo el viaje del cliente, los márgenes y las necesidades reales de una empresa. *La IA sin estrategia de negocio es solo un juguete; yo busco que genere valor.*
+*   🤝 **Gestión de Equipos y Atención al Cliente:** La empatía y la comunicación asertiva son mi base. *Me enfoco en crear soluciones de IA que mejoren la experiencia del usuario final, no que la compliquen.*
+
+---
+
+### 🚀 Mi viaje actual en la IA
+
+Actualmente estoy inmerso en mi **Taller de Especialización en IA**. 
+Este repositorio es mi cuaderno de bitácora. Aquí no vas a encontrar código perfecto de un senior, sino el proceso transparente, los errores, los aprendizajes y los primeros pasos de un profesional experimentado aprendiendo un nuevo idioma.
+
+#### 📂 Proyectos y Prácticas del Taller
+*(A medida que avances en el taller, irás enlazando tus repositorios aquí. Te dejo la estructura sugerida):*
+
+*   **[Nombre de tu primer proyecto/ejercicio]** *(Enlace al repo)*
+    *   *El reto:* Qué problema intentabas resolver.
+    *   *La solución:* Cómo usaste la IA para abordarlo.
+    *   *Mi reflexión:* Qué aprendí como principiante y cómo lo conecto con mi experiencia en [docencia/e-commerce].
+*   **[Próximo proyecto]** *(Enlace al repo)*
+    *   *Próximamente...*
+
+---
+
+### 🧠 Mi filosofía
+
+> *"No me da vergüenza no saber. Mi experiencia me enseñó que la verdadera incompetencia es negarse a aprender. A los 52 años, mi mayor habilidad es saber cómo aprender."*
+
+---
+
+### 📬 Conectemos
+
+Si te interesa colaborar, compartir conocimientos sobre IA aplicada a negocios/educación, o simplemente charlar sobre esta fascinante transición de carrera:
+
+*   📧 **Email:** [tu.correo@ejemplo.com]
+*   💼 **LinkedIn:** [enlace a tu perfil de LinkedIn]
+*   🐙 **GitHub:** Estás aquí :)
+
+---
+*Actualizado por última vez: Julio 2026*
